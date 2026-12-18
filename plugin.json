@@ -1,0 +1,17 @@
+{
+  "name": "sal-icp-account-qualification-tiering",
+  "displayName": "Defining Ideal Customer Profiles (ICP) and Account Tiering Rules (Xác định chân dung khách hàng lý tưởng (ICP) và phân hạng tài khoản B2B)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/sal-icp-account-qualification-tiering",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Defining Ideal Customer Profiles (ICP) and Account Tiering Rules | Xác định chân dung khách hàng lý tưởng (ICP) và phân hạng tài khoản B2B - Xây dựng chân dung ICP dựa trên dữ liệu",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply sal-icp-account-qualification-tiering (Xác định chân dung khách hàng lý tưởng (ICP) và phân hạng tài khoản B2B) to my current task",
+    "Validate inputs and checklist for sal-icp-account-qualification-tiering"
+  ]
+}
